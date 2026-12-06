@@ -1,7 +1,0 @@
-geopandas>=1.0
-matplotlib>=3.8
-contextily>=1.6
-pandas>=2.2
-numpy>=1.26
-shapely>=2.0
-pyproj>=3.6
